@@ -164,40 +164,31 @@ button:focus-visible {
 }
 
 .theme-track {
-  position: relative;
-  display: flex;
+  display: block;
   width: 3.5rem;
   height: 1.85rem;
-  align-items: center;
-  justify-content: space-between;
-  padding-inline: 0.42rem;
   border: 1px solid var(--muted);
   border-radius: 2rem;
   background: var(--surface);
 }
 
-.theme-track::before {
-  position: absolute;
-  inset: 0.18rem auto auto 0.18rem;
-  width: 1.36rem;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--accent);
-  content: "";
-}
-
-.theme-toggle[aria-checked="true"] .theme-track::before {
-  transform: translateX(1.57rem);
-}
-
 .theme-track svg {
-  position: relative;
-  width: 0.82rem;
-  height: 0.82rem;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
-.theme-toggle[aria-checked="false"] svg:first-of-type,
-.theme-toggle[aria-checked="true"] svg:last-of-type {
+.theme-knob {
+  fill: var(--accent);
+  transform-box: view-box;
+}
+
+.theme-toggle[aria-checked="true"] .theme-knob {
+  transform: translateX(50%);
+}
+
+.theme-toggle[aria-checked="false"] .theme-sun,
+.theme-toggle[aria-checked="true"] .theme-moon {
   color: var(--background);
 }
 
@@ -292,13 +283,13 @@ button:focus-visible {
 }
 
 @media (forced-colors: active) {
-  .theme-track::before {
-    background: Highlight;
+  .theme-knob {
+    fill: Highlight;
     forced-color-adjust: none;
   }
 
-  .theme-toggle[aria-checked="false"] svg:first-of-type,
-  .theme-toggle[aria-checked="true"] svg:last-of-type {
+  .theme-toggle[aria-checked="false"] .theme-sun,
+  .theme-toggle[aria-checked="true"] .theme-moon {
     color: HighlightText;
     forced-color-adjust: none;
   }
@@ -484,7 +475,7 @@ button:focus-visible {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .theme-track::before {
+  .theme-knob {
     transition: transform 180ms ease;
   }
 
