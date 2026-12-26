@@ -53,29 +53,38 @@
           >
             <span class="theme-track" aria-hidden="true">
               <svg
-                viewBox="0 0 24 24"
+                viewBox="0 0 100 50"
                 fill="none"
                 stroke="currentColor"
                 stroke-width="2"
-                stroke-linecap="round"
                 focusable="false"
               >
-                <circle cx="12" cy="12" r="4"></circle>
-                <path
-                  d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
-                ></path>
-              </svg>
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linejoin="round"
-                focusable="false"
-              >
-                <path
-                  d="M20.6 14.1A8.7 8.7 0 0 1 9.9 3.4 8.8 8.8 0 1 0 20.6 14.1Z"
-                ></path>
+                <circle
+                  class="theme-knob"
+                  cx="25"
+                  cy="25"
+                  r="20"
+                  stroke="none"
+                ></circle>
+                <g
+                  class="theme-sun"
+                  transform="translate(13 13)"
+                  stroke-linecap="round"
+                >
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path
+                    d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+                  ></path>
+                </g>
+                <g
+                  class="theme-moon"
+                  transform="translate(63 13)"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20.6 14.1A8.7 8.7 0 0 1 9.9 3.4 8.8 8.8 0 1 0 20.6 14.1Z"
+                  ></path>
+                </g>
               </svg>
             </span>
           </button>
