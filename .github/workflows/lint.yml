@@ -10,39 +10,6 @@ name: Lint
       - main
 
 jobs:
-  eslint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with:
-          cache: npm
-      - run: npm ci
-      - run: npx eslint --fix --max-warnings 0 . --ext .js,.ts,.tsx,.astro
-
-  prettier:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with:
-          cache: npm
-      - run: npm ci
-      - run: >
-          npx prettier
-          --check
-          '**/*.{ts,tsx,md,mdx,json,js,mjs,cjs,astro,yml,yaml,glsl,prettierrc}'
-
-  typescript:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with:
-          cache: npm
-      - run: npm ci
-      - run: npx tsc --project ./tsconfig.json
-
   yamllint:
     runs-on: ubuntu-latest
     steps:

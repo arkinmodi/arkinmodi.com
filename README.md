@@ -1,4 +1,4 @@
 # arkinmodi.com
 
-Welcome to my portfolio website! Check it out at
-[arkinmodi.com](https://arkinmodi.com)!
+My [portfolio site](https://arkinmodi.com/) is served directly from `public/`.
+It uses HTML, CSS, and vanilla JavaScript with no package install or build step.

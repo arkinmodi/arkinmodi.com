@@ -1,28 +1,17 @@
 {
-  "build": {
-    "env": {
-      "ENABLE_VC_BUILD": "1"
-    }
-  },
-  "headers": [
-    {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "max-age=86400, public"
-        }
-      ]
-    }
-  ],
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public",
   "redirects": [
     {
       "source": "/resume",
-      "destination": "http://resume.arkinmodi.com/"
+      "destination": "https://storage.googleapis.com/eddd81a0-5c17-45e5-b5f4-3ad1fbf44d4e/resume.pdf"
     },
     {
       "source": "/github",
-      "destination": "https://www.github.com/arkinmodi/"
+      "destination": "https://github.com/arkinmodi"
     },
     {
       "source": "/linkedin",
