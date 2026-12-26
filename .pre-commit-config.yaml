@@ -30,8 +30,10 @@ repos:
         additional_dependencies:
           - prettier@latest
         types_or:
-          - yaml
+          - css
+          - html
           - javascript
+          - yaml
 
       - id: prettier-markdown
         name: Prettier (markdown)

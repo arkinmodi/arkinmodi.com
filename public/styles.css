@@ -109,7 +109,9 @@ button:focus-visible {
   background: var(--surface);
   color: var(--text);
   font-size: 0.94rem;
-  transition: background-color 150ms ease, border-color 150ms ease;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
 }
 
 .button:hover {
@@ -226,7 +228,10 @@ button:focus-visible {
   position: absolute;
   z-index: -1;
   inset: 0;
-  mask-image: linear-gradient(var(--field-veil) min(20%, 8rem), transparent min(100%, 43rem));
+  mask-image: linear-gradient(
+    var(--field-veil) min(20%, 8rem),
+    transparent min(100%, 43rem)
+  );
   content: "";
 }
 
@@ -264,7 +269,8 @@ button:focus-visible {
 @media (forced-colors: none) {
   .hero::before,
   .hero h1 {
-    animation: gradient-drift 8s cubic-bezier(0.42, 0.25, 0.58, 0.75) infinite alternate;
+    animation: gradient-drift 8s cubic-bezier(0.42, 0.25, 0.58, 0.75) infinite
+      alternate;
   }
 
   @media (prefers-reduced-motion: reduce) {
